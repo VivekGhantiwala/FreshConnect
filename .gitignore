@@ -1,0 +1,185 @@
+# Dependencies
+node_modules/
+*/node_modules/
+**/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+**/.env
+
+# Build outputs
+build/
+dist/
+*/build/
+*/dist/
+**/build/
+**/dist/
+.next/
+out/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE and editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+
+# Temporary files
+~$*
+*.tmp
+*.temp
+*.bak
+*.backup
+.cache/
+tmp/
+temp/
+
+# Coverage directory
+coverage/
+*.lcov
+.nyc_output/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Optional npm cache directory
+.npm/
+
+# Optional eslint cache
+.eslintcache
+
+# Yarn
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+.pnp.*
+
+# Testing
+coverage/
+.jest/
+
+# Misc
+*.pem
+.vercel
+.turbo
+
+# Debug
+debug/
+*.debug
+
+# Local development
+*.local
+
+# Package locks (optional - uncomment if you want to ignore)
+# package-lock.json
+# yarn.lock
+
+# MongoDB data
+data/
+mongodb-data/
+
+# Uploads (all upload directories and large files)
+uploads/
+**/uploads/
+public/uploads/
+**/public/uploads/
+
+# Large files (GitHub has 100MB limit, warns at 50MB)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.wmv
+*.flv
+
+# Large image files in uploads only
+**/uploads/*.png
+**/uploads/*.jpg
+**/uploads/*.jpeg
+**/uploads/*.gif
+**/uploads/*.webp
+
+# Store images (large uploaded images)
+**/store-image/backend/uploads/*
+
+# Large asset files (videos, recordings)
+**/asset/*.mp4
+**/asset/Recording*
+
+# Large PDFs (keep documentation but exclude very large ones if needed)
+# documentation.pdf
+# Green delicious food product*.pdf
+
+# Git LFS tracking comment (for future use if needed)
+# If you need to track large files, install Git LFS:
+# git lfs install
+# git lfs track "*.pdf"
+# git lfs track "*.pptx"
+
+# Compiled files
+*.com
+*.class
+*.dll
+*.exe
+*.o
+*.so
+
+# Archive files
+*.7z
+*.dmg
+*.gz
+*.iso
+*.jar
+*.rar
+*.tar
+*.zip
+
+# Documentation temporary files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+~$*.pdf
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# Backup files
+*.orig
